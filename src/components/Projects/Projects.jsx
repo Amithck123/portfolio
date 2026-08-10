@@ -31,7 +31,7 @@ const projects = [
   },
 
   {
-    title: "Hospital Management System",
+    title: "Medigrid-Ai",
 
     image: "/images/hospital.jpeg",
 
@@ -43,11 +43,12 @@ const projects = [
       "MongoDB",
       "Node",
       "Express",
+      "RAG/Ai"
     ],
 
-    github: "#",
+    github: "https://github.com/Amithck123/Medigrid-Ai-Implementation.git",
 
-    demo: "#",
+    demo: "https://medigrid-75gpueyxs-crazzey-s-projects.vercel.app/",
   },
 
   {
