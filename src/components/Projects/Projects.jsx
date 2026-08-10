@@ -51,22 +51,22 @@ const projects = [
   },
 
   {
-    title: "Blood Bank Management",
+    title: "Chat-Bot",
 
-    image: "/images/Blood bank management .jpeg",
+    image: "/images/ChatBot.jpeg",
 
     description:
-      "Blood Bank Management application with donor registration, blood inventory, requests and admin management.",
-
+      "A Chatbot application built using React.js, Node.js, and MongoDB with AI/RAG integration for intelligent responses and user-friendly interface.",
     tech: [
       "React",
       "Node",
       "MongoDB",
+      "AI/RAG",
     ],
 
-    github: "https://github.com/Amithck123/Blood-Bank-Management-System.git",
+    github: "https://github.com/Amithck123/chatbot.git",
 
-    demo: "http://localhost:8000/",
+    demo: "http://localhost:5173/",
   },
 
   {
